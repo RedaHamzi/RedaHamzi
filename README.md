@@ -55,7 +55,7 @@ I'm a Computer Science student at **ESI Algiers** (expected graduation **2028**)
 | [**AEI**](https://github.com/RedaHamzi/AEI) | Algeria Excellence & Innovation Awards platform: a bilingual FR/EN public site (categories, vision, partners, news, applications, contact) with a Supabase-backed admin panel for managing content and applications, plus Cloudinary uploads. Built with React 18, Vite, Supabase, and Tailwind CSS. |
 | [**gdg_ctf**](https://github.com/RedaHamzi/gdg_ctf) | Self-hosted CTF platform for a GDG club event: Flask APIs, React + TypeScript apps, an intentionally vulnerable social lab, a Playwright admin review bot, and a Caddy edge proxy. |
 | [**ESI-Calendar**](https://github.com/RedaHamzi/ESI-Calendar) | React + Capacitor timetable app for ESI Algiers with classroom/group schedules, teacher and session search, offline ICS sync, and a serverless sync proxy. [Live web app](https://esi-calendar-ashy.vercel.app) |
-| **istakim** | Currently not available as a public repository under this account — details are available on request. |
+| [**istakim**](https://github.com/RedaHamzi/istakim) | Offline habit and promise tracker: daily checklist, covenant history, penalty ledger, and English/Arabic/French UI. Built with React, TypeScript, Vite, Tailwind CSS, SQLite, and Capacitor. |
 
 ## Contact
 
